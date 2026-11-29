@@ -615,8 +615,18 @@ button { font-family: var(--font); cursor: pointer; border: 0; }
   border-radius: 999px;
   padding: 4px 12px;
 }
-.dex-legend { display: flex; gap: 6px; flex-wrap: wrap; font-size: .78rem; }
-.dex-legend span { padding: 3px 10px; border-radius: 999px; }
+.dex-complete {
+  background: linear-gradient(90deg, #FFF0B8, #FFE1A8);
+  color: #8A5A00;
+  border-radius: 16px;
+  padding: 10px 12px;
+  font-size: .9rem;
+  text-align: center;
+  box-shadow: 0 3px 0 #F0CE86;
+  animation: popIn .4s both;
+}
+.dex-complete[hidden] { display: none; }
+.dex-legend { display: flex; gap: 6px; flex-wrap: wrap; font-size: .78rem; }.dex-legend span { padding: 3px 10px; border-radius: 999px; }
 .dex-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

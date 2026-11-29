@@ -465,6 +465,8 @@
     const order = { common: 0, special: 1, legend: 2 };
     const sorted = PUPPIES.slice().sort((a, b) => order[a.rarity] - order[b.rarity]);
     $('dex-progress').textContent = `${caughtCount()} / ${PUPPIES.length}`;
+    const allDone = caughtCount() === PUPPIES.length;
+    $('dex-complete').hidden = !allDone;
     const legend = Object.keys(RARITY).map(k => {
       const r = RARITY[k];
       return `<span style="background:${r.soft};color:${r.color}">${r.stars} ${r.name}</span>`;
