@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>🐶 지우의 강아지 잡기</title>
+<meta name="description" content="초1 지우를 위한 강아지 잡기 퀴즈 게임 — 수학·영어·한자·예쁘게 말하기 문제를 풀고 24마리 강아지 친구를 도감에 모아요!">
+<meta name="theme-color" content="#FFF7EE">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="phone" id="app">
+  <div class="deco-blob b1" aria-hidden="true"></div>
+  <div class="deco-blob b2" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <button class="round-btn" id="btn-back" aria-label="뒤로 가기" hidden>←</button>
+    <div class="brand">🐶 <span>지우의 강아지 잡기</span></div>
+    <button class="round-btn" id="btn-mute" aria-label="소리 켜기/끄기">🔊</button>
+  </header>
+
+  <main id="screens">
+
+    <!-- 🏠 홈 -->
+    <section class="screen active" id="screen-home">
+      <div class="hero">
+        <div class="hero-art" id="hero-art"></div>
+        <div class="bubble">안녕 지우야!<br>강아지 친구를 만나러 가자!</div>
+      </div>
+
+      <div class="level-card">
+        <div class="lv-row">
+          <span class="lv-badge" id="lv-badge">Lv.1</span>
+          <span class="lv-title" id="lv-title">새싹 산책러</span>
+          <span class="dex-pill" id="dex-pill">🐾 0/24</span>
+        </div>
+        <div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div>
+        <div class="lv-meta"><span id="xp-text">0 / 100 XP</span><span id="treat-text">🦴 0</span></div>
+      </div>
+
+      <div class="menu">
+        <button class="big-btn primary" id="btn-adventure">🎲 랜덤 모험</button>
+        <button class="big-btn" id="btn-category">📚 과목 골라서 하기</button>
+        <div class="row2">
+          <button class="mid-btn" id="btn-dex">📖 강아지 도감<i class="badge" id="dex-badge">0</i></button>
+          <button class="mid-btn" id="btn-review">📝 오답 다시 풀기<i class="badge alt" id="wrong-badge">0</i></button>
+        </div>
+      </div>
+
+      <div class="peek-wrap">
+        <div class="peek-title">🐾 오늘 만날지도 몰라요</div>
+        <div class="peek" id="peek"></div>
+      </div>
+
+      <div class="howto">
+        <div class="how"><i>1</i><b>문제를 읽어요</b></div>
+        <div class="how-arrow">→</div>
+        <div class="how"><i>2</i><b>맞히면 간식 🦴</b></div>
+        <div class="how-arrow">→</div>
+        <div class="how"><i>3</i><b>도감에 쏘옥!</b></div>
+      </div>
+
+      <p class="foot-note">말티즈부터 전설의 황금멍멍이까지 24마리!<br>문제를 맞혀 간식을 주면 강아지가 친구가 되어요.</p>    </section>
+
+    <!-- 📚 과목 고르기 -->
+    <section class="screen" id="screen-category">
+      <h2 class="screen-title">어떤 문제로 놀까?</h2>
+      <p class="screen-sub">과목을 고르면 그 과목 문제로 강아지를 만나요</p>
+      <div class="cat-grid" id="cat-grid"></div>
+      <button class="big-btn primary" id="btn-cat-random">🎲 아무거나! 랜덤 모험</button>
+      <button class="ghost-btn" id="btn-cat-cancel">홈으로</button>
+    </section>
+
+    <!-- 🐾 강아지 등장 -->
+    <section class="screen" id="screen-encounter">
+      <div class="enc-scene">
+        <div class="grass" aria-hidden="true"></div>
+        <div class="rarity-tag" id="enc-rarity">보통</div>
+        <div class="enc-art" id="enc-art"></div>
+        <div class="speech" id="enc-speech"></div>
+      </div>
+      <h2 class="enc-name" id="enc-name">말티즈</h2>
+      <p class="enc-personality" id="enc-personality">새침한 애교쟁이</p>
+      <div class="need-row" id="enc-need-row"></div>
+      <button class="big-btn primary" id="btn-enc-start">🦴 간식 주며 인사하기</button>
+      <button class="ghost-btn" id="btn-enc-skip">다른 강아지 만나기</button>
+    </section>
+
+    <!-- ❓ 퀴즈 -->
+    <section class="screen" id="screen-quiz">
+      <div class="quiz-head">
+        <div class="mini-pup" id="quiz-pup"></div>
+        <div class="quiz-pup-info">
+          <b id="quiz-pup-name">말티즈</b>
+          <div class="meter" id="quiz-meter" aria-label="친구 게이지"></div>
+        </div>
+      </div>
+      <div class="q-card">
+        <div class="q-top">
+          <span class="chip" id="q-chip">🔢 수학</span>
+          <span class="q-step" id="q-step">1 / 2</span>
+        </div>
+        <h2 class="q-text" id="q-text">3 + 4 = ?</h2>
+        <button class="speak-btn" id="q-speak" hidden>🔊 들어 보기</button>
+      </div>
+      <div class="opts" id="q-opts"></div>
+      <div class="feedback" id="feedback" hidden>
+        <div class="fb-title" id="fb-title">정답이에요!</div>
+        <p class="fb-why" id="fb-why"></p>
+        <button class="big-btn primary" id="btn-next">다음 ➜</button>
+      </div>
+    </section>
+
+    <!-- 🎉 결과 -->
+    <section class="screen" id="screen-result">
+      <div class="res-burst" id="res-burst">🎉</div>
+      <h2 class="res-title" id="res-title">잡았다!</h2>
+      <div class="res-art" id="res-art"></div>
+      <div class="res-name" id="res-name">말티즈</div>
+      <p class="res-desc" id="res-desc"></p>
+      <div class="reward-row" id="res-rewards"></div>
+      <button class="big-btn primary" id="btn-res-again">또 만나러 가기</button>
+      <button class="mid-btn" id="btn-res-dex">📖 도감에서 보기</button>
+    </section>
+
+    <!-- 📖 도감 -->
+    <section class="screen" id="screen-dex">
+      <div class="dex-head">
+        <h2 class="screen-title">📖 강아지 도감</h2>
+        <span class="dex-progress" id="dex-progress">0 / 24</span>
+      </div>
+      <div class="dex-legend" id="dex-legend"></div>
+      <div class="dex-grid" id="dex-grid"></div>
+      <button class="ghost-btn" id="btn-dex-home">홈으로</button>
+    </section>
+
+    <!-- 📝 오답 -->
+    <section class="screen" id="screen-review">
+      <h2 class="screen-title">📝 오답 다시 풀기</h2>
+      <p class="screen-sub" id="review-sub">틀린 문제를 다시 맞히면 목록에서 사라져요</p>
+      <div class="review-list" id="review-list"></div>
+      <button class="big-btn primary" id="btn-review-start">다시 풀기 시작</button>
+      <button class="ghost-btn" id="btn-review-home">홈으로</button>
+    </section>
+
+  </main>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <!-- 강아지 상세 시트 -->
+  <div class="sheet" id="sheet" hidden>
+    <div class="sheet-bg" id="sheet-bg"></div>
+    <div class="sheet-card" id="sheet-card" role="dialog" aria-modal="true">
+      <button class="sheet-close" id="sheet-close" aria-label="닫기">✕</button>
+      <div id="sheet-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script src="js/art.js"></script>
+<script src="js/data.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

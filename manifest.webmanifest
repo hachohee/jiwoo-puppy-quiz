@@ -1,0 +1,20 @@
+{
+  "name": "지우의 강아지 잡기",
+  "short_name": "강아지 잡기",
+  "description": "초1 지우를 위한 강아지 잡기 퀴즈 게임 — 수학·영어·한자·예쁘게 말하기 문제를 풀고 24마리 강아지 친구를 도감에 모아요!",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF7EE",
+  "theme_color": "#FFF7EE",
+  "categories": ["education", "games", "kids"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

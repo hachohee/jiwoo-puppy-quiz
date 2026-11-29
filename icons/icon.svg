@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE7CE"/>
+      <stop offset="1" stop-color="#FFC19E"/>
+    </linearGradient>
+    <radialGradient id="fur" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#FFF3DC"/>
+      <stop offset="1" stop-color="#F6CE8E"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="120" cy="120" r="26" fill="#FFD9BC" opacity=".7"/>
+  <circle cx="404" cy="150" r="18" fill="#FFD9BC" opacity=".7"/>
+  <circle cx="88" cy="380" r="18" fill="#FFD9BC" opacity=".7"/>
+
+  <!-- 귀 -->
+  <path d="M168 206 Q118 118 150 92 Q200 110 232 172 Z" fill="#E8AC5E" stroke="#C98A3E" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M344 206 Q394 118 362 92 Q312 110 280 172 Z" fill="#E8AC5E" stroke="#C98A3E" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- 얼굴 -->
+  <circle cx="256" cy="272" r="146" fill="url(#fur)" stroke="#D79A4E" stroke-width="12"/>
+  <!-- 이마 무늬 -->
+  <path d="M196 190 q60 -46 120 0 q-18 -30 -60 -30 q-42 0 -60 30 Z" fill="#FFF6E4" opacity=".9"/>
+
+  <!-- 볼 -->
+  <ellipse cx="166" cy="306" rx="26" ry="16" fill="#FF9C86" opacity=".45"/>
+  <ellipse cx="346" cy="306" rx="26" ry="16" fill="#FF9C86" opacity=".45"/>
+
+  <!-- 눈 -->
+  <ellipse cx="204" cy="264" rx="24" ry="28" fill="#3B2A23"/>
+  <ellipse cx="308" cy="264" rx="24" ry="28" fill="#3B2A23"/>
+  <circle cx="212" cy="252" r="9" fill="#fff"/>
+  <circle cx="316" cy="252" r="9" fill="#fff"/>
+  <circle cx="196" cy="274" r="5" fill="#fff" opacity=".85"/>
+  <circle cx="300" cy="274" r="5" fill="#fff" opacity=".85"/>
+
+  <!-- 주둥이 -->
+  <ellipse cx="256" cy="330" rx="66" ry="46" fill="#FFF8EA"/>
+  <path d="M256 308 C274 308 284 318 284 328 C284 342 271 353 256 358 C241 353 228 342 228 328 C228 318 238 308 256 308 Z" fill="#4A3A34"/>
+  <ellipse cx="245" cy="318" rx="8" ry="5" fill="#fff" opacity=".5"/>
+  <path d="M256 358 l0 14" stroke="#4A3A34" stroke-width="9" stroke-linecap="round"/>
+  <path d="M256 372 q-22 20 -40 2" stroke="#4A3A34" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M256 372 q22 20 40 2" stroke="#4A3A34" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <path d="M236 384 q20 34 40 0 q-4 34 -20 34 q-16 0 -20 -34 Z" fill="#FF8FA3" stroke="#E76F88" stroke-width="6"/>
+
+  <!-- 하트 -->
+  <path d="M404 352 c0 -16 22 -26 32 -10 c10 -16 32 -6 32 10 c0 22 -32 40 -32 40 c0 0 -32 -18 -32 -40 Z" fill="#FF7C93" opacity=".95" transform="translate(6 -268) scale(.95)"/>
+</svg>
