@@ -1,5 +1,5 @@
 /* 지우의 강아지 잡기 — 오프라인에서도 열려요 */
-const CACHE = 'jiwoo-puppy-v1';
+const CACHE = 'jiwoo-puppy-v2';
 const ASSETS = [
   './',
   './index.html',

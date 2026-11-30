@@ -62,7 +62,7 @@ with sync_playwright() as p:
 
     check(pg.title() == '🐶 지우의 강아지 잡기', '페이지 제목')
     check(pg.is_visible('#screen-home'), '홈 화면 표시')
-    check('0/24' in pg.inner_text('#dex-pill'), '처음 도감 0/24')
+    check('0/34' in pg.inner_text('#dex-pill'), '처음 도감 0/34')
     check(pg.locator('.dex-card').count() == 0, '도감 화면은 열기 전에는 비어 있음')
     pg.screenshot(path=str(SHOT / '01_home.png'))
 

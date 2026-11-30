@@ -15,7 +15,7 @@
     legend: { name: '전설', stars: '★★★', need: 1, color: '#E8A81B', soft: '#FFF4D2' }
   };
 
-  /* ---------------- 🐶 강아지 24마리 ---------------- */
+  /* ---------------- 🐶 강아지 34마리 ---------------- */
   const PUPPIES = [
     {
       id: 'maltese', name: '말티즈', en: 'Maltese', rarity: 'common', bg: '#FFF1E6',
@@ -184,6 +184,76 @@
       desc: '비가 그친 뒤에만 나타나는 전설의 강아지예요. 무지개 털을 쓰다듬으면 소원이 이루어진대요.',
       hello: '안녕! 나는 무지개멍멍이야. 오늘 하늘에 무지개가 떴어!',
       art: { fur: '#F5E9FF', fur2: '#E9D8FB', ear: 'long', head: 'round', mark: 'none', tongue: true, rainbow: true, acc: 'bow', accColor: '#FFC2D1', muzzle: '#FFFFFF' }
+    },
+    {
+      id: 'papillon', name: '파피용', en: 'Papillon', rarity: 'common', bg: '#FFF5EC',
+      personality: '나비 귀 멋쟁이',
+      desc: '나비 날개처럼 크고 예쁜 귀가 매력이에요. 똑똑하고 가볍게 폴짝폴짝 잘 뛰어요.',
+      hello: '안녕! 내 귀가 나비 날개 같지? 나는 파피용이야!',
+      art: { fur: '#FFFFFF', fur2: '#F3EAE0', earColor: '#C8854B', ear: 'bat', head: 'round', mark: 'mask', spot: '#C8854B', tongue: true, acc: 'bow', accColor: '#FFC2D1', muzzle: '#FFFFFF' }
+    },
+    {
+      id: 'cocker', name: '코커스패니얼', en: 'Cocker Spaniel', rarity: 'common', bg: '#FFF4E6',
+      personality: '찰랑귀 에너자이저',
+      desc: '길고 복슬복슬한 귀를 흔들며 산책하는 걸 제일 좋아해요. 웃는 얼굴이 참 다정해요.',
+      hello: '멍멍! 산책 갈 시간인가요? 나는 코커스패니얼이야!',
+      art: { fur: '#E6A962', fur2: '#D4914A', earColor: '#C97B36', ear: 'long', head: 'round', mark: 'none', tongue: true, acc: 'collar', accColor: '#7FC8A9', muzzle: '#F9E6CD' }
+    },
+    {
+      id: 'jackrussell', name: '잭러셀테리어', en: 'Jack Russell Terrier', rarity: 'common', bg: '#F4F9FF',
+      personality: '폴짝폴짝 점프왕',
+      desc: '몸집은 작아도 점프 실력이 대단해요. 공 던지기 놀이를 하면 하루 종일 지치지 않아요.',
+      hello: '폴짝! 공 높이 던져 줄래? 나는 잭러셀테리어야!',
+      art: { fur: '#FFFFFF', fur2: '#F2EAE0', earColor: '#C86F3C', ear: 'drop', head: 'round', mark: 'mask', spot: '#C86F3C', tongue: true, acc: 'bandana', accColor: '#6FB6E8', muzzle: '#FFFFFF' }
+    },
+    {
+      id: 'minipin', name: '미니핀', en: 'Miniature Pinscher', rarity: 'common', bg: '#FFF2EE',
+      personality: '씩씩한 작은 수호자',
+      desc: '반짝이는 까만 털과 갈색 눈썹이 멋져요. 작은 사슴처럼 씩씩하게 걸어요.',
+      hello: '안녕! 나는 날쌘돌이 미니핀이야. 같이 달릴까?',
+      art: { fur: '#52433E', fur2: '#3E312D', ear: 'point', head: 'apple', mark: 'tan', spot: '#D98B48', tongue: false, brows: true, acc: 'collar', accColor: '#FF6F61', muzzle: '#D98B48' }
+    },
+    {
+      id: 'basset', name: '바셋하운드', en: 'Basset Hound', rarity: 'common', bg: '#FBF5EC',
+      personality: '느긋한 긴 귀 탐정',
+      desc: '땅에 닿을 만큼 긴 귀와 순한 눈망울을 가졌어요. 서두르지 않고 천천히 산책해요.',
+      hello: '어슬렁어슬렁~ 나는 긴 귀 바셋하운드야. 천천히 가자.',
+      art: { fur: '#FFF8F0', fur2: '#EFE2D3', earColor: '#9C623B', ear: 'long', head: 'long', mark: 'mask', spot: '#B97848', tongue: false, brows: true, acc: 'none', muzzle: '#FFF8F0' }
+    },
+    {
+      id: 'boston', name: '보스턴테리어', en: 'Boston Terrier', rarity: 'special', bg: '#F5F6FA',
+      personality: '턱시도 입은 신사',
+      desc: '까만 털과 하얀 무늬가 멋진 턱시도처럼 보여요. 예의 바르고 장난기가 넘쳐요.',
+      hello: '반가워요! 턱시도가 잘 어울리는 보스턴테리어예요.',
+      art: { fur: '#3C3736', fur2: '#2D2928', ear: 'bat', head: 'square', mark: 'cheek', spot: '#FFFFFF', blaze: true, tongue: true, acc: 'bow', accColor: '#FF9C86', muzzle: '#FFFFFF', snout: 'wide' }
+    },
+    {
+      id: 'chowchow', name: '차우차우', en: 'Chow Chow', rarity: 'special', bg: '#FFF3E4',
+      personality: '포근한 곰돌이 사자',
+      desc: '사자 갈기처럼 풍성하고 폭신한 털을 가졌어요. 듬직하고 조용히 곁을 지켜 줘요.',
+      hello: '안녕~ 곰돌이 같지만 나는 차우차우야. 안아 봐도 돼!',
+      art: { fur: '#D98245', fur2: '#C46C32', ear: 'round', head: 'wide', mark: 'none', tongue: true, acc: 'scarf', accColor: '#FFD75E', muzzle: '#EAB07A' }
+    },
+    {
+      id: 'afghan', name: '아프간하운드', en: 'Afghan Hound', rarity: 'special', bg: '#FCF6EC',
+      personality: '비단결 머리 모델',
+      desc: '길고 반짝이는 금빛 털이 바람에 휘날려요. 우아하게 걷는 모습이 모델 같아요.',
+      hello: '안녕! 내 긴 머리카락 멋지지? 나는 아프간하운드야.',
+      art: { fur: '#F5DFBA', fur2: '#E7CA98', earColor: '#8A674A', ear: 'long', head: 'long', mark: 'none', tongue: true, topknot: true, acc: 'flower', muzzle: '#FFF6E6' }
+    },
+    {
+      id: 'coton', name: '꼬똥드툴레아', en: 'Coton de Tulear', rarity: 'special', bg: '#F4FBF8',
+      personality: '목화솜 행복 요정',
+      desc: '목화솜처럼 보송보송한 하얀 털을 가졌어요. 언제나 방긋 웃으며 기분을 좋게 해 줘요.',
+      hello: '방긋! 나는 목화솜 강아지 꼬똥드툴레아야!',
+      art: { fur: '#FFFCF8', fur2: '#F2EBE2', ear: 'drop', head: 'round', mark: 'none', tongue: true, acc: 'flower', muzzle: '#FFFFFF' }
+    },
+    {
+      id: 'starlight', name: '별빛멍멍이', en: 'Starlight Legend', rarity: 'legend', bg: '#EEF4FF',
+      personality: '밤하늘 반짝이 수호자',
+      desc: '별이 빛나는 밤에만 만날 수 있는 전설의 강아지예요. 곁에 있으면 좋은 꿈을 꾸게 해 줘요.',
+      hello: '반짝반짝! 밤하늘에서 온 전설의 별빛멍멍이야!',
+      art: { fur: '#DCE8FF', fur2: '#C3D7FC', ear: 'point', head: 'round', mark: 'cheek', spot: '#FFFFFF', blaze: true, tongue: true, acc: 'crown', muzzle: '#FFFFFF', tail: 'curl' }
     }
   ];
 
